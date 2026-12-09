@@ -1,0 +1,6 @@
+{
+  "name": "Zone 6 · Offset Live Analyzer",
+  "description": "European roulette -18/+18 offset 3-split live 6-spin analyzer for Pattern, Neighbour, Terminal, and Faces zones with 6 target numbers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
